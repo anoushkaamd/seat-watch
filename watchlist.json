@@ -1,8 +1,13 @@
 {
   "term": "202730",
   "courses": [
-    { "subject": "FINA", "number": "4412" },
-    { "subject": "FINA", "number": "4220" },
-    { "subject": "FINA", "number": "2720" }
+    {
+      "subject": "FINA",
+      "number": "4220"
+    },
+    {
+      "subject": "FINA",
+      "number": "2720"
+    }
   ]
 }
