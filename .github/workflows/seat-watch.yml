@@ -16,7 +16,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: seat-watch
+  group: seat-watch-${{ github.event.inputs.mode || 'watch' }}
   cancel-in-progress: false
 
 jobs:
